@@ -1,0 +1,9 @@
+img {
+    width: 1090px;
+   height: 613px;
+    border: 8px solid #020202;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(red, green, blue, alpha);
+    display: block;
+    margin: 200px auto;
+    }
